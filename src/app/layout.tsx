@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   title: "NeuroTwin AI — Alzheimer's Digital Twin Platform",
   description: "An AI Digital Twin for Alzheimer's Disease Progression. Multimodal data fusion, brain age prediction, drug simulation, and explainable AI for neurodegenerative disease research.",
   icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    icon: "/favicon.svg",
   },
 };
 
